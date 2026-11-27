@@ -210,6 +210,7 @@ def run(args, parser=None):
                 parser.error("Incomplete anchor stage: explicitly select saved --masks or use a new run folder")
             _fresh_stage_directory(anchor_dir, directory, args.resume)
             command = common + schedule_command + ["--species", *args.species, "--split", str(args.split_id),
+                                "--checkpoint", str(base),
                                 "--out-dir", str(anchor_dir), "--steps", str(args.steps),
                                 "--batch-size", str(args.batch_size), "--mask-lr", str(args.mask_lr),
                                 "--beta-lr", str(args.beta_lr), "--weight-decay", str(args.weight_decay),
