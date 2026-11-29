@@ -1,5 +1,7 @@
 # NuWa OFP 실험 인계
 
+새로운 실행에는 [단일 방법 실행 안내](RUN_SINGLE.md)를 먼저 보세요. `run_taylor`, `run_sequential`, `run_combined`는 과거 결과 폴더 없이 anchor에서 원하는 모델 하나만 만듭니다. `--evaluate`로 평가를 추가하고 `--dry-run`으로 입력과 계획을 확인할 수 있습니다. 아래 네 조합 명령은 2026-11-25 기록의 재구성용입니다.
+
 2026-11-25 Colab/Drive 작업물을 팀 저장소의 `4b5d2ae` 위에 추가했습니다. 로컬 DEEP 폴더는 비교용 원본입니다. 기존 `main.py`와 `nuwa/method`는 변경하지 않아 11월 27일의 `--checkpoint` 버그 수정이 유지됩니다.
 
 ## 먼저 볼 파일
