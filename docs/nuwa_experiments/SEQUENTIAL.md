@@ -1,5 +1,8 @@
 # 2. 순차 FC2 보정 단독
 
+**과거 실험 없이 순차 보정 하나만 실행:** `python -m nuwa.experiments.run_sequential --reference checkpoints/team_horse_base_8702/anchor.pth --out-dir outputs/sequential_new --device cuda:0`.
+최종 모델은 `outputs/sequential_new/sequential/edge.pth`입니다. Activation 점수와 순차 보정만 적용하며 Taylor·대조군·SKP 학습은 실행하지 않습니다. `--evaluate`를 추가하면 validation 평가도 합니다. 자세한 준비와 옵션은 [단일 방법 실행 안내](RUN_SINGLE.md)를 참고하세요. 아래 `sequential_activation` 명령은 과거 실험을 재구성할 때만 사용합니다.
+
 뉴런 선택은 Activation으로 고정하고, 앞선 층을 압축한 현재 모델에서 다음 층의 보정 특징을 다시 수집합니다. FC2 최소제곱 계산법과 선택 뉴런은 유지합니다. 복원 목표는 현재 입력에 원래 local FC2를 적용한 출력이며, 별도 전체 teacher는 사용하지 않습니다.
 
 **의존성: Taylor/공통 실험 도구 PR을 먼저 병합해야 합니다.** 이 PR의 실행 코드는 그 PR의 `nuwa.experiments.common`, `data`, `references`를 사용합니다. 이 PR 자체는 Taylor ranking을 적용하지 않습니다.
