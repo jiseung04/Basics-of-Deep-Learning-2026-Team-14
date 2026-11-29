@@ -1,5 +1,13 @@
 # NuWa for ViTPose / AP-10K
 
+## Colab OFP experiments: Taylor ranking and sequential FC2
+
+For the 2026-11-25 horse/dog experiments, see the
+[handoff and reproducibility guide](docs/nuwa_experiments/HANDOFF.md),
+[submitted experiment summary](docs/nuwa_experiments/NuWa_OFP_Experiment_Summary.md),
+and [Colab launcher](notebooks/03_ofp_four_way.ipynb).
+The guide links the saved results, source snapshots, and external checkpoints.
+
 Prune a ViTPose model for one or more animal species, then compare its accuracy,
 size and inference speed with the original model. The model keeps all 17 AP-10K
 keypoints and runs on CPU or NVIDIA GPU.
