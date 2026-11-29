@@ -1,5 +1,8 @@
 # 1. Taylor Ranking 단독
 
+**Taylor 하나만 실행:** `python -m nuwa.experiments.run_taylor --reference checkpoints/team_horse_base_8702/anchor.pth --out-dir outputs/taylor_new --device cuda:0`.
+최종 모델은 `outputs/taylor_new/taylor/edge.pth`입니다. 정확도 평가도 하려면 `--evaluate`를 추가하세요. Activation 대조군과 SKP 학습은 실행하지 않습니다. 환경·입력·세 방법별 전체 옵션은 [단일 방법 실행 안내](RUN_SINGLE.md)를 참고하세요. 아래 `improve` 명령은 기존 두 방법 비교용으로 유지합니다.
+
 기존 Activation 뉴런 선택을 Pose Loss 기반 Taylor 점수로 바꿉니다. 기존 FC2 최소제곱 보정은 그대로 유지합니다. 동일 anchor·MHA·MLP 폭·입력 crop에서 비교합니다.
 
 | 기존 FC2 보정 조건 | Activation AP | Taylor AP |

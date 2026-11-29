@@ -1,5 +1,7 @@
 # 재현과 Taylor OFP 개량 실험
 
+원하는 방법 하나만 새로 실행하려면 [단일 방법 실행 안내](RUN_SINGLE.md)를 사용하세요. 이 문서의 `improve` 예시는 기존 Activation/Taylor 비교 흐름입니다.
+
 기존 `main.py`와 `nuwa/method` 파일을 수정하지 않고 추가하는 실험 모듈입니다. 실험 구현은 `.py`, 조건은 JSON, 코랩은 설치와 실행만 담당합니다. 임시 Python 파일을 만드는 bootstrap은 없습니다.
 
 ## 구성
